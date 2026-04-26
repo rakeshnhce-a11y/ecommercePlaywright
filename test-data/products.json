@@ -1,0 +1,40 @@
+{
+  "sampleProducts": [
+    {
+      "id": "prod-001",
+      "name": "Chocolate Birthday Cake",
+      "category": "Cakes",
+      "expectedPriceRange": { "min": 1500, "max": 10000 },
+      "searchKeyword": "chocolate cake"
+    },
+    {
+      "id": "prod-002",
+      "name": "Red Rose Bouquet",
+      "category": "Flowers",
+      "expectedPriceRange": { "min": 500, "max": 5000 },
+      "searchKeyword": "roses"
+    },
+    {
+      "id": "prod-003",
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "expectedPriceRange": { "min": 2000, "max": 30000 },
+      "searchKeyword": "headphones"
+    }
+  ],
+
+  "cartScenarios": [
+    {
+      "id": "cart-001",
+      "description": "Single item, default quantity",
+      "searchKeyword": "cake",
+      "quantity": 1
+    },
+    {
+      "id": "cart-002",
+      "description": "Single item, quantity 2",
+      "searchKeyword": "flowers",
+      "quantity": 2
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Auto-generated reports land here. Excluded from git via .gitignore.
+# Subdirectories created at runtime:
+#   html-report/     - Playwright HTML report (npm run report)
+#   json-report/     - Machine-readable JSON results
+#   junit/           - JUnit XML for CI dashboards
+#   logs/            - Winston rotating log files
+#   test-artifacts/  - Screenshots, videos, trace zips

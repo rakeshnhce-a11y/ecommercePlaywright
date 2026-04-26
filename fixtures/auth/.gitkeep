@@ -1,0 +1,3 @@
+# This directory holds the auto-generated browser storage state (auth session).
+# The file user-storage-state.json is created by running: npx playwright test --project=setup
+# It is excluded from version control via .gitignore.
